@@ -1,1 +1,1 @@
-hello
+We are always looking for new ideas! Let us know through discussions 
